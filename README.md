@@ -3,4 +3,3 @@
 -a new change
 -conflict -1
 -conflict 2
--hi
