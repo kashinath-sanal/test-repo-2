@@ -2,3 +2,4 @@
 -this is a sample change 
 -a new change
 -conflict -1
+-conflict -2
